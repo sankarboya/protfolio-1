@@ -32,6 +32,16 @@ const projects = [
     live: "https://weather-app-rp3z.onrender.com",
     
   },
+   {
+    title: "Chat App",
+    type: "Live auto reply chat app",
+    description:
+      "Chat app interface with responsive auto reply meassage, send message, and a focused information layout.",
+    tech: ["React", "API", "Bootstrap", "UX"],
+    icon: "bi-cloud-sun",
+    live: "https://weather-app-rp3z.onrender.com",
+    
+  },
 ];
 const skills = [
   { name: "React JS", icon: "bi-atom" },
